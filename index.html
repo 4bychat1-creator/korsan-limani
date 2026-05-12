@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏴‍☠️ Korsan Limanı - Komut Rehberi</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #0a0a1a;
+            color: #e0d5b7;
+            font-family: 'Georgia', serif;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: linear-gradient(180deg, #1a0f0a 0%, #0a0a1a 100%);
+            border: 2px solid #5a3a0a;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 0 50px rgba(255, 140, 0, 0.1);
+        }
+        h1 {
+            text-align: center;
+            font-size: 2.5em;
+            color: #f0c040;
+            text-shadow: 2px 2px 4px #000;
+            margin-bottom: 10px;
+        }
+        h2 {
+            color: #f0c040;
+            border-bottom: 1px solid #5a3a0a;
+            padding-bottom: 10px;
+            margin: 30px 0 15px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #a08050;
+            margin-bottom: 30px;
+            font-style: italic;
+        }
+        .command-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        .command-card {
+            background: #1a1a2e;
+            border: 1px solid #3a2a0a;
+            border-radius: 10px;
+            padding: 15px;
+            transition: all 0.3s;
+        }
+        .command-card:hover {
+            border-color: #f0c040;
+            box-shadow: 0 0 20px rgba(255, 140, 0, 0.2);
+            transform: translateY(-2px);
+        }
+        .command-card code {
+            background: #2a1a0a;
+            color: #f0c040;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 1.1em;
+            display: block;
+            margin-bottom: 8px;
+        }
+        .command-card p {
+            color: #a08070;
+            font-size: 0.9em;
+            line-height: 1.4;
+        }
+        .badge {
+            display: inline-block;
+            background: #5a3a0a;
+            color: #f0c040;
+            padding: 2px 8px;
+            border-radius: 5px;
+            font-size: 0.7em;
+            margin-left: 5px;
+        }
+        .warning {
+            background: #3a0a0a;
+            border: 1px solid #5a0a0a;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+            text-align: center;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #5a4a3a;
+            font-size: 0.8em;
+        }
+        @media (max-width: 600px) {
+            .container { padding: 15px; }
+            h1 { font-size: 1.8em; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏴‍☠️ KORSAN LİMANI</h1>
+        <p class="subtitle">"Ölü Adam Limanı'nda servet seni bekliyor... ya da darağacı."</p>
+        
+        <div class="warning">
+            ⚠️ <strong>V6 NIGHTMARE</strong> - Hardcore Ekonomi Modu aktif! Para kazanmak zor, kaybetmek kolay.
+        </div>
+
+        <h2>🎛️ Ana Panel</h2>
+        <div class="command-grid">
+            <div class="command-card">
+                <code>!liman</code>
+                <p>Ana kontrol panelini açar. Tüm sisteme buradan ulaşabilirsin.</p>
+            </div>
+            <div class="command-card">
+                <code>!yardim</code>
+                <p>Tüm komutları listeler.</p>
+            </div>
+        </div>
+
+        <h2>🏪 Market Sistemi</h2>
+        <div class="command-grid">
+            <div class="command-card">
+                <code>!basla</code>
+                <p>Yeni market kurar. <span class="badge">500💰</span></p>
+            </div>
+            <div class="command-card">
+                <code>!profil</code>
+                <p>Profilini, seviyeni, servetini gösterir.</p>
+            </div>
+            <div class="command-card">
+                <code>!market</code>
+                <p>Dükkanındaki ürünleri ve satış fiyatlarını listeler.</p>
+            </div>
+            <div class="command-card">
+                <code>!envanter</code>
+                <p>Ürün, cevher ve üretilen eşyaları gösterir.</p>
+            </div>
+            <div class="command-card">
+                <code>!toptanci</code>
+                <p>Ürün listesini numaralı gösterir.</p>
+            </div>
+            <div class="command-card">
+                <code>!toptanci 1 5</code>
+                <p>1 numaralı üründen 5 tane alır.</p>
+            </div>
+            <div class="command-card">
+                <code>!banka</code>
+                <p>Nakit ve banka bakiyeni gösterir.</p>
+            </div>
+            <div class="command-card">
+                <code>!banka yatir 1000</code>
+                <p>Bankaya para yatırır. <span class="badge">Baskından korur!</span></p>
+            </div>
+            <div class="command-card">
+                <code>!banka cek 500</code>
+                <p>Bankadan para çeker.</p>
+            </div>
+        </div>
+
+        <h2>⛏️ Kaynak Toplama</h2>
+        <div class="command-grid">
+            <div class="command-card">
+                <code>!maden</code>
+                <p>Maden bölgelerini listeler (4 bölge).</p>
+            </div>
+            <div class="command-card">
+                <code>!maden karatepe</code>
+                <p>Kara Tepe'de kazı yapar. <span class="badge">En kolay</span></p>
+            </div>
+            <div class="command-card">
+                <code>!maden seytan</code>
+                <p>Şeytan Kayalıkları'nda kazı. <span class="badge">En zor</span></p>
+            </div>
+            <div class="command-card">
+                <code>!balik</code>
+                <p>Şansına balık tutar. Hava durumu etkiler.</p>
+            </div>
+            <div class="command-card">
+                <code>!demirci</code>
+                <p>Tüm cevherleri tek seferde satar.</p>
+            </div>
+        </div>
+
+        <h2>🏗️ Üretim ve Bina</h2>
+        <div class="command-grid">
+            <div class="command-card">
+                <code>!uretim</code>
+                <p>Üretim tariflerini listeler.</p>
+            </div>
+            <div class="command-card">
+                <code>!uretim sword</code>
+                <p>Korsan kılıcı üretir. <span class="badge">420💰</span></p>
+            </div>
+            <div class="command-card">
+                <code>!bina</code>
+                <p>Binalarını ve yükseltme maliyetlerini gösterir.</p>
+            </div>
+            <div class="command-card">
+                <code>!bina_yukselt tower</code>
+                <p>Savunma kulesini yükseltir. <span class="badge">Savaş bonusu</span></p>
+            </div>
+        </div>
+
+        <h2>👥 Mürettebat</h2>
+        <div class="command-grid">
+            <div class="command-card">
+                <code>!tayfa</code>
+                <p>Tayfa rollerini ve morali gösterir.</p>
+            </div>
+            <div class="command-card">
+                <code>!tayfa_al gunner</code>
+                <p>Topçu alır. <span class="badge">Baskın bonusu</span></p>
+            </div>
+            <div class="command-card">
+                <code>!tayfa_besle</code>
+                <p>Tayfayı doyurur (100💰). Aç kalırlarsa isyan eder!</p>
+            </div>
+        </div>
+
+        <h2>⛵ Tersane ve Sefer</h2>
+        <div class="command-grid">
+            <div class="command-card">
+                <code>!tersane</code>
+                <p>Gemi satın alma panelini açar.</p>
+            </div>
+            <div class="command-card">
+                <code>!sefer</code>
+                <p>Sefer rotalarını listeler (3 rota).</p>
+            </div>
+            <div class="command-card">
+                <code>!sefer kisa</code>
+                <p>Kısa sefere çıkar. <span class="badge">40dk</span></p>
+            </div>
+            <div class="command-card">
+                <code>!tamir</code>
+                <p>Gemiyi tamir eder. <span class="badge">800💰</span></p>
+            </div>
+        </div>
+
+        <h2>⚔️ Savaş ve Baskın</h2>
+        <div class="command-grid">
+            <div class="command-card">
+                <code>!savas @kisi</code>
+                <p>Market savaşı başlatır. <span class="badge">5dk cooldown</span></p>
+            </div>
+            <div class="command-card">
+                <code>!baskin @kisi</code>
+                <p>Gizli baskın yapar. <span class="badge">Günde max 5</span></p>
+            </div>
+            <div class="command-card">
+                <code>!kraken</code>
+                <p>Deniz canavarına saldırır. <span class="badge">Her saat %10 şans</span></p>
+            </div>
+        </div>
+
+        <h2>🍻 Meyhane ve Eğlence</h2>
+        <div class="command-grid">
+            <div class="command-card">
+                <code>!liman → 🍻 Meyhane</code>
+                <p>Meyhane panelini açar: Zar, Slot, Kaçak Kumar, Ziyafet, Dedikodu</p>
+            </div>
+            <div class="command-card">
+                <code>!defineci</code>
+                <p>Define haritası satın alır.</p>
+            </div>
+            <div class="command-card">
+                <code>!eczaci</code>
+                <p>İksir, zehir ve kalkan satın alır.</p>
+            </div>
+            <div class="command-card">
+                <code>!artirma</code>
+                <p>Açık artırmaya teklif verir.</p>
+            </div>
+        </div>
+
+        <h2>🎁 Ödüller ve Görevler</h2>
+        <div class="command-grid">
+            <div class="command-card">
+                <code>!gunluk</code>
+                <p>Günlük ödül alır. <span class="badge">800💰</span></p>
+            </div>
+            <div class="command-card">
+                <code>!gorevler</code>
+                <p>3 günlük görevi listeler.</p>
+            </div>
+            <div class="command-card">
+                <code>!gorev 1</code>
+                <p>1. görevin ödülünü alır.</p>
+            </div>
+            <div class="command-card">
+                <code>!basarimlar</code>
+                <p>Açılan başarımları gösterir.</p>
+            </div>
+        </div>
+
+        <h2>🏆 Sıralama ve Sosyal</h2>
+        <div class="command-grid">
+            <div class="command-card">
+                <code>!liderlik</code>
+                <p>En zengin 10 oyuncuyu gösterir.</p>
+            </div>
+            <div class="command-card">
+                <code>!turnuva</code>
+                <p>Lig ödüllerini gösterir.</p>
+            </div>
+            <div class="command-card">
+                <code>!diplomasi</code>
+                <p>Diğer oyuncularla ilişkilerini gösterir.</p>
+            </div>
+            <div class="command-card">
+                <code>!filo</code>
+                <p>Filo durumunu gösterir.</p>
+            </div>
+            <div class="command-card">
+                <code>!filo_kur &lt;isim&gt;</code>
+                <p>Yeni filo kurar.</p>
+            </div>
+        </div>
+
+        <h2>🔄 Otomatik Sistemler</h2>
+        <div class="command-grid">
+            <div class="command-card">
+                <code>Pasif Satış</code>
+                <p>Her 90 saniyede 2-4 ürün otomatik satılır.</p>
+            </div>
+            <div class="command-card">
+                <code>Hava Durumu</code>
+                <p>Her saat değişir: Güneşli, Yağmurlu, Fırtına, Sisli, Gökkuşağı</p>
+            </div>
+            <div class="command-card">
+                <code>Liman Eventi</code>
+                <p>Her saat değişir: Vergi affı, Ticaret konvoyu, Maden humması...</p>
+            </div>
+            <div class="command-card">
+                <code>Vergi</code>
+                <p>Her saat otomatik kesilir: Seviye × 5 altın</p>
+            </div>
+            <div class="command-card">
+                <code>Tayfa Maaşı</code>
+                <p>Her saat otomatik kesilir: Rol başına 40-80 altın</p>
+            </div>
+            <div class="command-card">
+                <code>Depo Faresi</code>
+                <p>Her 90 saniyede %2 şansla 1 ürün kaybolur.</p>
+            </div>
+        </div>
+
+        <div class="warning">
+            🏴‍☠️ <strong>YENİ V6 ÖZELLİKLER:</strong> Suç sistemi, hapis, sefer olayları, depo faresi, tayfa maaşı, vergi, kaçak kumar!
+        </div>
+
+        <div class="footer">
+            Korsan Limanı V6 Nightmare &copy; 2025 | Discord Bot
+        </div>
+    </div>
+</body>
+</html>
